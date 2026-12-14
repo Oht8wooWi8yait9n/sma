@@ -190,17 +190,32 @@ def prerender_sma_pages(session: requests.Session, sma_urls: list[str], output_d
             if "<base " not in html.lower():
                 html = re.sub(r'(<head[^>]*>)', r'\1\n  <base href="https://sma.nasa.gov/">', html, count=1, flags=re.IGNORECASE)
 
-            # Zero-churn sanitization: strip dynamic ASP.NET state tokens, ephemeral axd scripts, and captcha GUIDs
+            # Zero-churn sanitization: strip dynamic ASP.NET state tokens, all inline/external
+            # scripts (Sitefinity/Telerik RadCaptcha/WebForm JS), volatile axd stylesheets,
+            # captcha GUIDs, and rolling NSRS "Codes were updated on <date>" timestamps.
+            html = re.sub(r'<script\b[^>]*>[\s\S]*?</script>\s*', '', html, flags=re.IGNORECASE)
+            html = re.sub(
+                r'<link\b[^>]*href=[\"\']/(?:WebResource|ScriptResource|Telerik\.Web\.UI\.WebResource)\.axd[^\"\']*[\"\'][^>]*>\s*',
+                '',
+                html,
+                flags=re.IGNORECASE,
+            )
             html = re.sub(r'<input[^>]*name=[\"\']__(?:VIEWSTATE|EVENTVALIDATION|VIEWSTATEGENERATOR|EVENTTARGET|EVENTARGUMENT)[\"\'][^>]*>\s*', '', html)
             html = re.sub(r'<input[^>]*id=[\"\']SMADateSiteLastUpdated[\"\'][^>]*>\s*', '', html, flags=re.IGNORECASE)
             html = re.sub(r'<input[^>]*name=[\"\']ctl\d+_TSSM[\"\'][^>]*>\s*', '', html, flags=re.IGNORECASE)
             html = re.sub(r'<div class=[\"\']aspNetHidden[\"\']>\s*</div>\s*', '', html, flags=re.IGNORECASE)
-            html = re.sub(r'<script[^>]*src=[\"\']/(?:WebResource|ScriptResource)\.axd[^\"\']*[\"\'][^>]*></script>\s*', '', html, flags=re.IGNORECASE)
             html = re.sub(r'(<img[^>]*id=[\"\'][^\"\']*radCaptcha_CaptchaImageUP[\"\'][^>]*)src=[\"\'][^\"\']*[\"\']', r'\1src=""', html)
             html = re.sub(r'guid=[a-f0-9\-]{36}', 'guid=STATIC_CAPTCHA_GUID', html)
             html = re.sub(r'(\.axd\?[^\"\']*?[?&](?:amp;)?t=)[0-9a-fA-F\-]+', r'\1STATIC', html, flags=re.IGNORECASE)
             html = re.sub(r'(\.axd\?(?:[^\"\']*?&(?:amp;)?)?d=)[A-Za-z0-9_\-%]+', r'\1STATIC', html, flags=re.IGNORECASE)
             html = re.sub(r'(/Sitefinity/[^\"\']*?\.(?:css|js)\?v=)\d+', r'\1STATIC', html, flags=re.IGNORECASE)
+            html = re.sub(
+                r'Codes were updated on\s+[A-Za-z]+\.?\s+\d{1,2},\s+\d{4}',
+                'NSRS Status Codes',
+                html,
+                flags=re.IGNORECASE,
+            )
+            html = re.sub(r'\n{3,}', '\n\n', html)
 
             # Write only if content changed
             needs_write = True
@@ -219,7 +234,10 @@ def prerender_sma_pages(session: requests.Session, sma_urls: list[str], output_d
             print(f"    [Pre-rendered] {u} -> {rel_path}")
         else:
             print(f"    [!] Failed to pre-render: {u}")
-            url_map[u] = u
+            if target_file.exists():
+                url_map[u] = f"{GH_PAGES_BASE}/{rel_path}"
+            else:
+                url_map[u] = u
     return url_map
 
 
