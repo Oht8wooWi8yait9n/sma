@@ -15,34 +15,10 @@
 <link href="/Content/Styles/sma_responsiveplaylist.css" rel="stylesheet"/>
 <link href="/Content/Styles/sma_custom.css" rel="stylesheet"/>
 
-        <script src="https://code.jquery.com/jquery-3.6.3.min.js" type="text/javascript"></script>
-		<script src="https://code.jquery.com/jquery-migrate-1.4.1.min.js" type="text/javascript"></script>
-		<script src="/Content/Scripts/jquery-ui-1.10.3.custom.min.js"></script>
-<script src="/Content/Scripts/jquery.ui.touch-punch.min.js"></script>
-<script src="/Content/Scripts/bootstrap.min.js"></script>
-<script src="/Content/Scripts/bootstrap-select.js"></script>
-<script src="/Content/Scripts/bootstrap-switch.js"></script>
-<script src="/Content/Scripts/flatui-checkbox.js"></script>
-<script src="/Content/Scripts/flatui-radio.js"></script>
-<script src="/Content/Scripts/jquery.tagsinput.js"></script>
-<script src="/Content/Scripts/jquery.placeholder.js"></script>
-<script src="/Content/Scripts/jquery.dotdotdot.js"></script>
-<script src="/Content/Scripts/jquery.paging.js"></script>
-<script src="/Content/Scripts/sma-responsiveplaylist.js"></script>
-<script src="/Content/Scripts/sma-jquery.tablesorter.js"></script>
-<script src="/Content/Scripts/application.js"></script>
-<script src="/Content/Scripts/sma.js"></script>
-<script src="/Content/Scripts/sma-likes.js"></script>
-
-		<!-- HTML5 shim, for IE6-8 support of HTML5 elements. -->
+        <!-- HTML5 shim, for IE6-8 support of HTML5 elements. -->
 		<!--[if lt IE 9]>
-			<script src="/Content/Scripts/html5shiv.js"></script>
-<script src="/Content/Scripts/respond.min.js"></script>
-
-		<![endif]-->
-		<script async type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=NASA&subagency=GRC" id="_fed_an_ua_tag"></script> 
-	
-	<style type="text/css">
+			<![endif]-->
+		<style type="text/css">
 	#HeaderWrapper {
 		height: 113px;
 	}
@@ -53,30 +29,7 @@
 		}
 	}
 	</style>
-<script type="text/javascript">jQuery(document).ready(function () {
-    jQuery('a[href*=".pdf"]').attr('target', '_blank');
-    jQuery('a[href^="http"]').not('a[href*=".nasa.gov"]').each(function () {
-        if (jQuery(this).parents(".rp_playlist").length == 0) {
-            jQuery(this).attr('target', '_blank');
-        }
-    });
-    jQuery('a[href*="satern.nasa.gov"]').each(function() {
-        jQuery(this).attr('href', 'https://satern.nasa.gov');
-    });
-  
-  jQuery('a[href*=".nasa.gov"]').each(function(){
-	var linkTarget = jQuery(this).attr('target');
-	if (linkTarget == undefined || linkTarget == "") {
-		var linkHref = jQuery(this).attr('href')
-		if ((linkHref.search('sma') != -1 && linkHref.search('nmis') == -1)|| linkHref.search('mailto') != -1 || jQuery(this).parents(".rp_playlist").length > 0) {
-			jQuery(this).attr('target', '_self');
-			}
-		else if (jQuery(this).attr("target") === undefined) {
-			jQuery(this).attr('target', '_blank');
-		}
-	}
-});
-});</script><meta name="Generator" content="Sitefinity 14.4.8152.0 DX" /><link rel="canonical" href="https://sma.nasa.gov/sma-disciplines/institutional-safety" /><link href="/Telerik.Web.UI.WebResource.axd?d=STATIC&amp;t=STATIC&amp;compress=0&amp;_TSM_CombinedScripts_=%3b%3bTelerik.Sitefinity.Resources%2c+Version%3d14.4.8152.0%2c+Culture%3dneutral%2c+PublicKeyToken%3db28c218413bdf563%3aen%3a4fd8513a-4760-4c69-b716-de189eda8de6%3a7a90d6a" type="text/css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/SMA/App_Themes/SMA/global/readme.css?v=STATIC" type="text/css" rel="stylesheet" /><link href="/Content/Styles/sma-discipline-color-lime.min.css" type="text/css" rel="stylesheet" media="all" /><link href="/Content/Styles/sma-discipline-core.min.css" type="text/css" rel="stylesheet" media="all" /><style type="text/css" media="all">.navbar.navbar-osma.navbar-fixed-top.subnavbar-fixed-top.navbar-inverse .container-fluid {
+<meta name="Generator" content="Sitefinity 14.4.8152.0 DX" /><link rel="canonical" href="https://sma.nasa.gov/sma-disciplines/institutional-safety" /><link href="/Sitefinity/WebsiteTemplates/SMA/App_Themes/SMA/global/readme.css?v=STATIC" type="text/css" rel="stylesheet" /><link href="/Content/Styles/sma-discipline-color-lime.min.css" type="text/css" rel="stylesheet" media="all" /><link href="/Content/Styles/sma-discipline-core.min.css" type="text/css" rel="stylesheet" media="all" /><style type="text/css" media="all">.navbar.navbar-osma.navbar-fixed-top.subnavbar-fixed-top.navbar-inverse .container-fluid {
     display: flex;
     padding: 0;
 }
@@ -858,7 +811,6 @@ table.modalPocTable tbody tr.PocCenter td {
     padding: 0;
 }
 
-
 #nav-disciplines-organizational ul  {
     margin-bottom: 16px;
     margin-top: 10px;
@@ -882,36 +834,7 @@ table.modalPocTable tbody tr.PocCenter td {
 
 <body>
 	<form method="post" action="./institutional-safety" id="aspnetForm" class="public">
-<script type="text/javascript">
-//<![CDATA[
-var theForm = document.forms['aspnetForm'];
-if (!theForm) {
-    theForm = document.aspnetForm;
-}
-function __doPostBack(eventTarget, eventArgument) {
-    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
-        theForm.__EVENTTARGET.value = eventTarget;
-        theForm.__EVENTARGUMENT.value = eventArgument;
-        theForm.submit();
-    }
-}
-//]]>
-</script>
-
-
-<script type="text/javascript">
-//<![CDATA[
-if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
-//]]>
-</script>
-
-<script type="text/javascript">
-//<![CDATA[
-Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm', [], [], [], 90, 'ctl00');
-//]]>
-</script>
-
-		<a href="#MainWrapper" class="btn" style="display: none;">Skip Navigation</a>
+<a href="#MainWrapper" class="btn" style="display: none;">Skip Navigation</a>
 		<div id="helperDiv1" class="SMAWindowMediaWidth" style="display:none;"></div> <!-- dummy divs to aid in detecting screen width -->
 		<div id="helperDiv2" class="SMAWindowMediaMaxWidth" style="display:none;"></div>
 		<div id="PublicWrapper" class="sfPublicWrapper">
@@ -954,7 +877,6 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
 
 </div>
 
-
 												</div>
 											</div>
 										</div>
@@ -970,7 +892,6 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
 										</div>
 										<div class="collapse navbar-collapse" id="navbar-collapse-1">
 											
-
 
 <div class="sfNavWrp sfNavHorizontalDropDownWrp hidden-lg" >
 	
@@ -1357,15 +1278,6 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
 	</ul>
 </div>
 
-<script type="text/javascript">
-	(function ($) {
-		var navMenu = $("[id$='navigationUl']");
-		var ulElements = navMenu.find("li:has(ul) > a");
-		ulElements.attr("href", "javascript:void(0)");
-		ulElements.addClass("dropdown-toggle");
-		ulElements.attr("data-toggle", "dropdown");
-	})(jQuery);
-</script>
 <div>
 	
 <!-- 2023.3.1616.45 -->
@@ -1383,9 +1295,6 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
       </li>
     
 
-
-
-
   
     
     
@@ -1397,9 +1306,6 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
         </ul>				
       </li>
     
-
-
-
 
   
     
@@ -1450,7 +1356,6 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
      </li>
    
 
-
   
     
     
@@ -1462,9 +1367,6 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
       </li>
     
 
-
-
-
   
     
     
@@ -1472,41 +1374,9 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
       <li><a href='/about'>About</a></li>
     
 
-
-
-
     </ul>
   </div>
-  <script type="text/javascript">
-   (function ($) {
-    var navMenu = $("[id$='navigationUl']");
-    var ulElements = navMenu.find("li:has(ul) > a");
-    ulElements.attr("href", "javascript:void(0)");
-    ulElements.addClass("dropdown-toggle");
-    ulElements.attr("data-toggle", "dropdown");
-
-  })(jQuery);
-
-</script>
-<script type="text/javascript">
-
-  jQuery(document).ready(function(){
-    jQuery('input[name="toggler"]').on("click", function(e){
-      if(jQuery(this).attr("value")=="Topic"){
-        jQuery("#displayABC").hide();
-        jQuery("#displayTopic").show();
-      }
-      if(jQuery(this).attr("value")=="ABC"){
-       jQuery("#displayTopic").hide();
-       jQuery("#displayABC").show();
-     }
-     SMASetMaxHeight(".displayToggleBlock");
-     e.stopPropagation();
-   });
-  });
-</script>
-<input id="ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView_ClientState" name="ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView_ClientState" type="hidden" /><span id="ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView" style="display:none;"></span>
-
+  <input id="ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView_ClientState" name="ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView_ClientState" type="hidden" /><span id="ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView" style="display:none;"></span>
 
 </div>
 										</div>
@@ -1515,29 +1385,7 @@ Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm'
 							</div>
 							<div id="toolbox" style="display:none;">
 								
-<script type="text/javascript">(function($) {
-	$(document).ready(function() {
-		var $nav = $(".navbar.navbar-osma.navbar-fixed-top.subnavbar-fixed-top.navbar-inverse .container-fluid .collapse.navbar-collapse ul.nav.navbar-nav");
-		$nav.width((function(){
-			var width = $nav.find("li").length * 42;
-			$nav.find("li").each(function() {
-				width += $(this).width() == 0 ? (function(elem) {
-					return $(elem).find("a").text().length * 7;
-				})(this) : $(this).width();
-			});
-			return width;
-		})());
-		$nav.css("visibility", "visible");
-	});
-})(jq);</script><script type="text/javascript">jQuery(document).ready(function(){
-jQuery('.subnavbar-fixed-top ul.navbar-nav>li>a').each(function(){
-var divname = jQuery(this).attr('href');
-if (divname.match("^#") && jQuery(divname).length < 1){
-jQuery(this).parent().hide();
-}
-});
-});</script>
-							</div>
+</div>
 						</header>
 					</div>
 				</section>
@@ -1843,44 +1691,7 @@ jQuery(this).parent().hide();
   
 .newsslider p.bjqs-caption{display:block;width:96%;margin:0;padding:2%;position:absolute;bottom:0;}
 </style>
-<script src="/docs/default-source/default-library/bjqs-1-3.js"></script>
-<script type="text/javascript">
-  jQuery(document).ready(function(){
-   
- var slidecount = jQuery('div.newsslider>ul>li').length;
-    if(slidecount > 1){
-      SMASetMaxHeight("div.newsslider>ul>li");
-  var slideheight = jQuery('div.newsslider>ul>li').first().height();
-  var slidewidth = jQuery('div.newsslider').width();
-    
-  jQuery('div.newsslider>ul').addClass('bjqs');
-  
-    jQuery('.newsslider').bjqs({
-    animtype      : 'slide',
-    animduration : 500, // how fast the animation are
-    animspeed : 5000,
-    height: slideheight,
-    width: slidewidth,
-    responsive    : true,
-    showcontrols : false,
-    showmarkers : true,
-    randomstart   : false
-          });
-}
-     });
-  jQuery(window).resize(function () {
-    jQuery(".newsslider").css({"height": ""});
-    jQuery(".newsslider .bjqs-wrapper").css({"height": ""});
-    jQuery(".newsslider .bjqs").css({"height": ""});
-    jQuery(".newsslider .bjqs-slide").css({"height": ""});
-     SMASetMaxHeight(".newsslider .bjqs-slide");
-  
-     
-  });</script>
-
-        <input id="ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList_ClientState" name="ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList_ClientState" type="hidden" /><span id="ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList" style="display:none;"></span>
-
-
+<input id="ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList_ClientState" name="ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList_ClientState" type="hidden" /><span id="ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList" style="display:none;"></span>
 
 <span></span>
         </div>
@@ -2848,19 +2659,6 @@ jQuery(this).parent().hide();
 </div><div>
 	
 
-
-          
-          <script src="/docs/default-source/javascript/printmodalcombined.js"></script>
- <script>
-            function printThis(divId,docTitle){
-            if (Object.hasOwnProperty.call(window, "ActiveXObject") && !window.ActiveXObject) {
-    jQuery('#'+divId).printElement({printMode:'popup',pageTitle:docTitle, overrideElementCSS:['/docs/default-source/style-sheets/sma_print.css']});
-}
-else {
-  printJS({printable: divId,type:'html',style:'.hidden-print {display:none!important;}',docTitle: docTitle});
-}
-            }
-          </script>
           
           <style>
             @media print{
@@ -5325,7 +5123,7 @@ Alvin&nbsp;Boutte</h3>
                                                             <a href="javascript:printThis('modal_NSRS_Status_print','NSRS_Status');">
                                          			<i class="fa fa-print"></i> Print Version</a></div>
 								                        <div>
-                                      <p>Codes were updated on Dec. 2, 2026</p><p><br /><br />#832 &mdash; Closed 4/30/2025 &mdash; Educational Corrective Actions taken<br />#834 &mdash; Closed 8/29/2025 &mdash; Elevated concerns to Tech Authorities who determined methodologies are sufficient.<br />#836 &mdash; Closed 3/30/2026 &mdash; Procedural corrective actions are being implemented to address verified concerns.<br />#837 &mdash; Closed 5/21/25 &mdash; Physical and procedural Corrective Actions taken<br />#838 &mdash; Closed 2/20/2025 &mdash; Referred to the ASRS<br />#839 &mdash; Closed 2/20/2025 &mdash; Referred to the ASRS<br />#840 &mdash; Closed 9/4/2025 &mdash; Not a NASA Issue &mdash; Referred to Different Functional Authority<br />#841 &mdash; Closed 7/15/2025 &mdash; Referred to the ASRS<br />#842 &mdash; Closed 7/23/2025 &mdash; Center-directed physical Corrective Actions in work<br />#843 &mdash; Closed 1/22/2026 &mdash; Reported concern was elevated to appropriate level of authority; comprehensive risk management methods are in place to ensure safety and mission success.<br />#844 &mdash; Closed 8/26/2025 &mdash; Referred to the ASRS<br />#845 &mdash; Closed 9/8/2025 &mdash; Center-directed physical Corrective Actions in work<br />#846 &mdash; Closed&nbsp; 5/14/2026 &mdash; Cause of the concern does not hinder egress to official evacuation muster points/routes and does not otherwise block pedestrian travel.<br />#847 &mdash; Closed 12/11/2025 &mdash; Hazard was removed.<br />#848 &mdash; Closed 12/10/2025 &mdash; Reported safety concern was investigated but could not be substantiated. Appropriate hazard controls were verified.<br />#849 &mdash; Closed 9/24/2025 &mdash; Center-directed physical Corrective Actions in work<br />#850 &mdash; Closed 1/8/2026 &mdash; Reported concerns have been elevated to appropriate level of authority and will be addressed to prevent recurrence.<br />#851 &mdash; Closed 1/8/2026 &mdash; Reported concerns have been elevated to appropriate level of authority and will be addressed to prevent recurrence.<br />#852 &mdash; Closed 1/8/2026 &mdash; Reported concerns have been elevated to appropriate level of authority and will be addressed to prevent recurrence.<br />#853 &mdash; Closed 12/19/2025 &mdash; Educational Corrective Actions in work to ensure prompt action to and prevention of similar events in the future.<br />#854 &mdash; Closed 1/22/2026 &mdash; Inclement weather policies for contractors are determined by their employer and/or their contract.<br />#855 &mdash; Closed 2/6/2026 &mdash; Obstruction removed and will be monitored to prevent recurrence.<br />#856 &mdash; Closed 3/24/2026 &mdash; Physical corrective actions implemented or in work.<br />#857 &mdash; Closed 3/24/2026 &mdash; No out-of-compliance findings after review of latest audit. Current procedures for inventory retention have been vetted.<br />#858 &mdash; Closed 3/24/2026 &mdash; Physical corrective actions implemented and further inspections planned to verify compliance with applicable regulations and will be corrected as required.<br />#859 &mdash; Closed 3/24/2026 &mdash; Physical corrective actions implemented and further inspections planned to verify compliance with applicable regulations and will be corrected as required.<br />#860 &mdash; Closed 2/19/2026 &mdash; Current protocols do not involve the reported concerns.<br />#861 &mdash; Closed 3/30/2026 &mdash; Concern was elevated to appropriate risk accepter and accepted; Process updated to ensure safe installation; concern entered into PRACA for recurrence control and root cause analysis.<br />#862 &mdash; Closed 5/18/2026 &mdash; Plans are in place to identify/mitigate risks, improve facilities, and complete task while minimizing impact on equipment and personnel to ensure safety, mission success, and continuity of capabilities for the Agency.<br />#863 &mdash; Open<br />#864 &mdash; Closed 4/24/2026 &mdash; Referred to the ASRS<br />#865 &mdash; Closed 6/15/2026 &mdash; Investigation confirmed that NASA and OSHA requirements are being met through training, weather monitoring, a company-provided water container, and access to potable water within reasonable travel distances.<br />#866 &mdash; Closed 8/11/2026 &mdash; Obstruction causing concern has been removed.<br />#867 &mdash; Closed 8/11/2026 &mdash; Non-conformance report initiated to formally document concern, reconcile all affected records, and establish the correct baseline documentation.<br />#868 &mdash; Closed 10/5/2026 &mdash; Investigation identified no connection to NASA.<br />#869 &mdash; Closed 11/5/2026 &mdash; Area was inspected and a drain line cleared. Three months of monitoring confirmed that the issue was resolved.<br />#870 &mdash; Open<br />#871 &mdash; Closed 10/05/2026 &mdash; Procedures exist with contractor to allow for hydration during lulls, between vehicles, and during breaks. Management should be able to explain appropriate hydration and practices.<br />#872 &mdash; Open<br />#873 &mdash; Closed 10/29/2026 &mdash; Repairs completed to eliminate hazard.<br />#874 &mdash; Open<br />#875 &mdash; Closed 11/5/2026 &mdash; Identified concerns were corrected.<br />#876 &mdash; Closed 11/6/2026 &mdash; Concern was elevated to risk accepters, reviewed, and accepted as operating in accordance with plans.<br />#877 &mdash; Closed 11/13/2026 &mdash; Concern corrected per established procedures.<br />#878 &mdash; Closed 11/13/2026 &mdash; Processes are in place to maintain a safe operating environment and multiple efforts are ongoing to promote awareness and compliance.<br />#879 &mdash; Open<br />#880 &mdash; Open</p>
+                                      <p>NSRS Status Codes</p><p><br /><br />#832 &mdash; Closed 4/30/2025 &mdash; Educational Corrective Actions taken<br />#834 &mdash; Closed 8/29/2025 &mdash; Elevated concerns to Tech Authorities who determined methodologies are sufficient.<br />#836 &mdash; Closed 3/30/2026 &mdash; Procedural corrective actions are being implemented to address verified concerns.<br />#837 &mdash; Closed 5/21/25 &mdash; Physical and procedural Corrective Actions taken<br />#838 &mdash; Closed 2/20/2025 &mdash; Referred to the ASRS<br />#839 &mdash; Closed 2/20/2025 &mdash; Referred to the ASRS<br />#840 &mdash; Closed 9/4/2025 &mdash; Not a NASA Issue &mdash; Referred to Different Functional Authority<br />#841 &mdash; Closed 7/15/2025 &mdash; Referred to the ASRS<br />#842 &mdash; Closed 7/23/2025 &mdash; Center-directed physical Corrective Actions in work<br />#843 &mdash; Closed 1/22/2026 &mdash; Reported concern was elevated to appropriate level of authority; comprehensive risk management methods are in place to ensure safety and mission success.<br />#844 &mdash; Closed 8/26/2025 &mdash; Referred to the ASRS<br />#845 &mdash; Closed 9/8/2025 &mdash; Center-directed physical Corrective Actions in work<br />#846 &mdash; Closed&nbsp; 5/14/2026 &mdash; Cause of the concern does not hinder egress to official evacuation muster points/routes and does not otherwise block pedestrian travel.<br />#847 &mdash; Closed 12/11/2025 &mdash; Hazard was removed.<br />#848 &mdash; Closed 12/10/2025 &mdash; Reported safety concern was investigated but could not be substantiated. Appropriate hazard controls were verified.<br />#849 &mdash; Closed 9/24/2025 &mdash; Center-directed physical Corrective Actions in work<br />#850 &mdash; Closed 1/8/2026 &mdash; Reported concerns have been elevated to appropriate level of authority and will be addressed to prevent recurrence.<br />#851 &mdash; Closed 1/8/2026 &mdash; Reported concerns have been elevated to appropriate level of authority and will be addressed to prevent recurrence.<br />#852 &mdash; Closed 1/8/2026 &mdash; Reported concerns have been elevated to appropriate level of authority and will be addressed to prevent recurrence.<br />#853 &mdash; Closed 12/19/2025 &mdash; Educational Corrective Actions in work to ensure prompt action to and prevention of similar events in the future.<br />#854 &mdash; Closed 1/22/2026 &mdash; Inclement weather policies for contractors are determined by their employer and/or their contract.<br />#855 &mdash; Closed 2/6/2026 &mdash; Obstruction removed and will be monitored to prevent recurrence.<br />#856 &mdash; Closed 3/24/2026 &mdash; Physical corrective actions implemented or in work.<br />#857 &mdash; Closed 3/24/2026 &mdash; No out-of-compliance findings after review of latest audit. Current procedures for inventory retention have been vetted.<br />#858 &mdash; Closed 3/24/2026 &mdash; Physical corrective actions implemented and further inspections planned to verify compliance with applicable regulations and will be corrected as required.<br />#859 &mdash; Closed 3/24/2026 &mdash; Physical corrective actions implemented and further inspections planned to verify compliance with applicable regulations and will be corrected as required.<br />#860 &mdash; Closed 2/19/2026 &mdash; Current protocols do not involve the reported concerns.<br />#861 &mdash; Closed 3/30/2026 &mdash; Concern was elevated to appropriate risk accepter and accepted; Process updated to ensure safe installation; concern entered into PRACA for recurrence control and root cause analysis.<br />#862 &mdash; Closed 5/18/2026 &mdash; Plans are in place to identify/mitigate risks, improve facilities, and complete task while minimizing impact on equipment and personnel to ensure safety, mission success, and continuity of capabilities for the Agency.<br />#863 &mdash; Open<br />#864 &mdash; Closed 4/24/2026 &mdash; Referred to the ASRS<br />#865 &mdash; Closed 6/15/2026 &mdash; Investigation confirmed that NASA and OSHA requirements are being met through training, weather monitoring, a company-provided water container, and access to potable water within reasonable travel distances.<br />#866 &mdash; Closed 8/11/2026 &mdash; Obstruction causing concern has been removed.<br />#867 &mdash; Closed 8/11/2026 &mdash; Non-conformance report initiated to formally document concern, reconcile all affected records, and establish the correct baseline documentation.<br />#868 &mdash; Closed 10/5/2026 &mdash; Investigation identified no connection to NASA.<br />#869 &mdash; Closed 11/5/2026 &mdash; Area was inspected and a drain line cleared. Three months of monitoring confirmed that the issue was resolved.<br />#870 &mdash; Open<br />#871 &mdash; Closed 10/05/2026 &mdash; Procedures exist with contractor to allow for hydration during lulls, between vehicles, and during breaks. Management should be able to explain appropriate hydration and practices.<br />#872 &mdash; Open<br />#873 &mdash; Closed 10/29/2026 &mdash; Repairs completed to eliminate hazard.<br />#874 &mdash; Open<br />#875 &mdash; Closed 11/5/2026 &mdash; Identified concerns were corrected.<br />#876 &mdash; Closed 11/6/2026 &mdash; Concern was elevated to risk accepters, reviewed, and accepted as operating in accordance with plans.<br />#877 &mdash; Closed 11/13/2026 &mdash; Concern corrected per established procedures.<br />#878 &mdash; Closed 11/13/2026 &mdash; Processes are in place to maintain a safe operating environment and multiple efforts are ongoing to promote awareness and compliance.<br />#879 &mdash; Open<br />#880 &mdash; Open</p>
                                     </div>
                                     
 							</div>
@@ -9596,7 +9394,6 @@ Alvin&nbsp;Boutte</h3>
           
 	<input id="ctl00_cph_main_ctl02_ctl00_ctl00_dynamicContentListView_ClientState" name="ctl00_cph_main_ctl02_ctl00_ctl00_dynamicContentListView_ClientState" type="hidden" /><span id="ctl00_cph_main_ctl02_ctl00_ctl00_dynamicContentListView" style="display:none;"></span>
 
-
 </div>
 						</article>
 					</div>
@@ -9640,260 +9437,6 @@ NASA Official: <span style="font-weight: normal;"><a href="/contact">Sallie Keit
 		</div>
 		
 	    
-<script type="text/javascript">jQuery(document).ready(function(){
-	jQuery('.subnavbar-fixed-top ul.navbar-nav>li>a').each(function(){
-		var divname = jQuery(this).attr('href');
-		if (jQuery(divname).length < 1){
-			jQuery(this).parent().hide();
-		}
-	});
-
-});
-
-(function($) {
-    function openModalFromPath() {
-        var path = window.location.pathname;
-        try {
-            path = window.location.pathname.split("/");
-            var modalId = path[path.length - 1];
-            $("[data-modal-url='/" + modalId + "']").each(function () {
-                try {
-                    $(this).modal('show');
-                } catch (e) {
-                    console.debug("Could not open modal with id: " + modald);
-                }
-            });
-        } catch (e) {
-            console.debug("Could not get modal id from path: " + path);
-        }
-    }
-
-	$(document).ready(function() {
-		try {
-			if (window.location.hash.length > 0 && $(window.location.hash).length > 0 && $(window.location.hash).hasClass("modal")) {
-				$(window.location.hash).modal('show');
-			} else {
-				openModalFromPath();
-			}
-		} catch(e) {
-			console.debug("Could not find modal with id: " + window.location.hash);
-		}
-	});
-})(jq);</script>
-	
-<script type="text/javascript" src="https://code.jquery.com/jquery-migrate-3.0.0.min.js"></script><script type="text/javascript">
-jQuery('#questionList > li > div.collapse').on('shown.bs.collapse', function () {
-    jQuery(this).prev().children().children().toggleClass('fa-caret-right fa-caret-down');
-});
-jQuery('#questionList > li > div.collapse').on('hidden.bs.collapse', function () {
-    jQuery(this).prev().children().children().toggleClass('fa-caret-down fa-caret-right');
-});
-
-// remove stellar on mobile and tablet devices
-if (jQuery(window).width() <= 1023) {
-    jQuery('section').removeAttr('data-stellar-background-ratio');
-};</script><script type="text/javascript" src="/docs/default-source/javascript/jquery-stellar-min.js"></script><script type="text/javascript" src="/docs/default-source/javascript/stellar_init.js"></script><script type="text/javascript" src="/docs/default-source/javascript/more_less.js"></script><script type="text/javascript" src="/docs/default-source/javascript/readmore.js"></script><script type="text/javascript">(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-ga('create', 'UA-45912537-1', 'auto');
-ga('set', 'transport', 'beacon');
-if (document.querySelectorAll('meta[name="OrigDate"]').length > 0) {
-var origDate = document.querySelector('meta[name="OrigDate"]').content;
-if(origDate != ""){ga('set', 'dimension1', origDate);}}
-
-if (document.querySelectorAll('meta[name="GATopic"]').length > 0) {
-    var gaTopic = document.querySelector('meta[name="GATopic"]').content;
-if(gaTopic != ""){ga('set', 'dimension2', gaTopic);}}
-
-if (document.querySelectorAll('meta[name="GAProductType"]').length > 0) {
-    var gaProductType = document.querySelector('meta[name="GAProductType"]').content;
-if(gaProductType != ""){ga('set', 'dimension3', gaProductType);}}
-
-if (document.querySelectorAll('meta[name="GAType"]').length > 0) {
-    var gaType = document.querySelector('meta[name="GAType"]').content;
-if(gaType != ""){ga('set', 'dimension4', gaType);}}
-
-if (document.querySelectorAll('meta[name="GACenter"]').length > 0) {
-    var gaCenter = document.querySelector('meta[name="GACenter"]').content;
-if(gaCenter != ""){ga('set', 'dimension5', gaCenter);}}
-
-if (document.querySelectorAll('meta[name="GAVideos]').length > 0) {
-    var gaVideo = document.querySelector('meta[name="GAVideos"]').content;
-if(gaVideo != ""){ga('set', 'dimension6', gaVideo);}}
-
-if (document.querySelectorAll('meta[name="GAEvents"]').length > 0) {
-    var gaEvent = document.querySelector('meta[name="GAEvents"]').content;
-if(gaEvent != ""){ga('set', 'dimension7', gaEvent);}}
-
-ga('send', 'pageview');
-
-ga(function() {
-    jq(document).on("shown.bs.modal", ".modal", function() {
-        ga('send', 'event', {
-            'eventCategory': 'Modal',
-            'eventAction': 'Click',
-            'eventLabel': this.id,
-            'eventValue': 0
-        });
-    });
-});</script><script type="text/javascript">window.GAMeasurementId = 'G-KC5NT81F9E';
-(function(window, document, tagType, id) {
-    var f = document.getElementsByTagName(tagType)[0],
-        scriptTag = document.createElement(tagType);
-    scriptTag.async = true;
-    scriptTag.src =
-        'https://www.googletagmanager.com/gtag/js?id=' + id;
-    f.parentNode.insertBefore(scriptTag, f);
-})(window, document, 'script', window.GAMeasurementId);
-
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-
-(function(measurementId) {
-  gtag('config', measurementId);
-
-  gtag('config', measurementId, {
-    'custom_map': {
-      'dimension1': 'OrigDate',
-      'dimension2': 'Topic',
-      'dimension3': 'ProductType',
-      'dimension4': 'Type',
-      'dimension5': 'Center',
-      'dimension6': 'Videos',
-      'dimension7': 'Events',
-    }
-  });
-
-  function GetMetaData(propertyName) {
-    var metaElement = document.querySelectorAll('meta[name="' + propertyName +'"]');
-    return metaElement.length > 0 ? metaElement[0].content : null;
-  }
-
-  window.GADimensions = {
-    'OrigDate': GetMetaData("OrigDate"),
-    'Topic': GetMetaData("GATopic"),
-    'ProductType': GetMetaData("GAProductType"),
-    'Type': GetMetaData("GAType"),
-    'Center': GetMetaData("GACenter"),
-    'Videos': GetMetaData("GAVideos"),
-    'Events': GetMetaData("GAEvents"),
-  };
-
-  gtag('event', 'pageview', window.GADimensions);
-})(window.GAMeasurementId);
-
-document.addEventListener("DOMContentLoaded", function(event) {
-    jq(document).on("shown.bs.modal", ".modal", function() {
-        gtag('event', 'Click', {
-            'eventCategory': 'Modal',
-            'eventLabel': this.id,
-            'eventValue': 0
-        });
-    });
-});</script><script type="text/javascript">(function trackOutbounds() {
-	
-	var hitCallbackHandler = function(url,win) {
-	    if (win) {
-		    window.open(url, win);
-	    } else {
-        	window.location.href = url;
-        }
-    };
-    
-    var addEvent = function(el, eventName, handler) {
-    
-		if (el.addEventListener) {
-			el.addEventListener(eventName, handler);
-			} else {
-			el.attachEvent('on' + eventName, function(){
-				handler.call(el);
-		    });
-		}
-	}
-	
-	if (document.getElementsByTagName) {
-		var el = document.getElementsByTagName('a');
-		var getDomain = document.domain.split('.').reverse()[1] + '.' + document.domain.split('.').reverse()[0];
-		
-		// Look thru each a element
-		for (var i=0; i < el.length;i++) {
-		
-			// Extract it's href attribute
-			var href = (typeof(el[i].getAttribute('href')) == 'string' ) ? el[i].getAttribute('href') : '';
-			
-			// Query the href for the top level domain (xxxxx.com)
-			var myDomain = href.match(getDomain);
-			
-			// If link is outbound and is not to this domain	
-			if ((href.match(/^(https?:|\/\/)/i)  && !myDomain) || href.match(/^mailto\:/i)) {
-			
-				// Add an event to click
-				addEvent(el[i],'click', function(e) {
-					var url = this.getAttribute('href'), win = (typeof(this.getAttribute('target')) == 'string') ? this.getAttribute('target') : '';
-							
-							console.log ("add event", url);
-					// Log even to Analytics, once done, go to the link
-					ga('send', 'event', 'outbound', 'click', url,
-						{'hitCallback': hitCallbackHandler(url,win)},
-						{'nonInteraction': 1}
-					);
-					
-					e.preventDefault();
-				});
-			}
-		}
-	}
-})();
-</script><script type="text/javascript">jq(document).ready(function() {
-	$(".mega-dropdown-menu .nav-tabs a").click(function(e) {
-		e.preventDefault();
-		jq(this).tab('show');
-		e.stopPropagation();
-	});
-
-	jQuery("#nav-disciplines-organizational li").sort(function(a, b) {
-		var an = jQuery(a).find("a").text(),
-		bn = jQuery(b).find("a").text();
-
-		if(an > bn) {
-			return 1;
-		}
-		if(an < bn) {
-			return -1;
-		}
-		return 0;
-	}).clone().appendTo(jQuery("#displayABC ul"));
-});</script><script type="text/javascript" src="/Content/Scripts/video.ga.js?ver=1"></script>
-<script type="text/javascript">
-//<![CDATA[
-;(function() {
-                        function loadHandler() {
-                            var hf = $get('ctl06_TSSM');
-                            if (!hf._RSSM_init) { hf._RSSM_init = true; hf.value = ''; }
-                            hf.value += ';Telerik.Sitefinity.Resources, Version=14.4.8152.0, Culture=neutral, PublicKeyToken=b28c218413bdf563:en:4fd8513a-4760-4c69-b716-de189eda8de6:7a90d6a';
-                            Sys.Application.remove_load(loadHandler);
-                        };
-                        Sys.Application.add_load(loadHandler);
-                    })();Sys.Application.add_init(function() {
-    $create(Telerik.Sitefinity.Services.Search.Web.UI.Public.SearchBox, {"disableSuggestions":true,"indexCatalogue":"combined-indexes-5-16-19","language":null,"minSuggestLength":3,"resultsUrl":"/search","searchButton":$get("ContentHeaderSearch_T40EBA3A0054_ctl00_ctl00_searchButton"),"searchTextBox":$get("ContentHeaderSearch_T40EBA3A0054_ctl00_ctl00_searchTextBox"),"siteId":"118a9c25-c36c-4108-8a7e-aa18cc03ebda","suggestionFields":"Title,Content","suggestionsRoute":"/restapi/search/suggestions"}, null, null, $get("ContentHeaderSearch_T40EBA3A0054"));
-});
-Sys.Application.add_init(function() {
-    $create(Telerik.Web.UI.RadListView, {"UniqueID":"ctl00$ContentNavigation$ctl00$ctl00$ctl00$dynamicContentListView","_clientSettings":{"DataBinding":{"ItemPlaceHolderID":"ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView_ItemsContainer","DataService":{}}},"_virtualItemCount":5,"clientStateFieldID":"ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView_ClientState","renderMode":1}, null, null, $get("ctl00_ContentNavigation_ctl00_ctl00_ctl00_dynamicContentListView"));
-});
-Sys.Application.add_init(function() {
-    $create(Telerik.Web.UI.RadListView, {"UniqueID":"ctl00$cph_main$C007$newsFrontendList$ctl00$ctl00$NewsList","_clientSettings":{"DataBinding":{"ItemPlaceHolderID":"ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList_ItemsContainer","DataService":{}}},"_virtualItemCount":5,"clientStateFieldID":"ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList_ClientState","renderMode":1}, null, null, $get("ctl00_cph_main_C007_newsFrontendList_ctl00_ctl00_NewsList"));
-});
-Sys.Application.add_init(function() {
-    $create(Telerik.Sitefinity.Web.UI.UserPreferences, {"_timeOffset":"0","_userBrowserSettingsForCalculatingDates":true,"timeZoneDisplayName":"UTC","timeZoneId":"UTC"}, null, null);
-});
-Sys.Application.add_init(function() {
-    $create(Telerik.Web.UI.RadListView, {"UniqueID":"ctl00$cph_main$ctl02$ctl00$ctl00$dynamicContentListView","_clientSettings":{"DataBinding":{"ItemPlaceHolderID":"ctl00_cph_main_ctl02_ctl00_ctl00_dynamicContentListView_ItemsContainer","DataService":{}}},"_virtualItemCount":217,"clientStateFieldID":"ctl00_cph_main_ctl02_ctl00_ctl00_dynamicContentListView_ClientState","renderMode":1}, null, null, $get("ctl00_cph_main_ctl02_ctl00_ctl00_dynamicContentListView"));
-});
-//]]>
-</script>
 </form>
 </body>
 </html>
