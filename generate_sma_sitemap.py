@@ -192,8 +192,11 @@ def prerender_sma_pages(session: requests.Session, sma_urls: list[str], output_d
 
             # Zero-churn sanitization: strip dynamic ASP.NET state tokens, all inline/external
             # scripts (Sitefinity/Telerik RadCaptcha/WebForm JS), volatile axd stylesheets,
-            # captcha GUIDs, and rolling NSRS "Codes were updated on <date>" timestamps.
+            # Sitefinity/Telerik CMS patch version tags, captcha GUIDs, and rolling NSRS
+            # "Codes were updated on <date>" timestamps.
             html = re.sub(r'<script\b[^>]*>[\s\S]*?</script>\s*', '', html, flags=re.IGNORECASE)
+            html = re.sub(r'<meta\b[^>]*name=[\"\']Generator[\"\'][^>]*>\s*', '', html, flags=re.IGNORECASE)
+            html = re.sub(r'<!--\s*\d{4}\.\d+\.\d+\.\d+\s*-->\s*', '', html)
             html = re.sub(
                 r'<link\b[^>]*href=[\"\']/(?:WebResource|ScriptResource|Telerik\.Web\.UI\.WebResource)\.axd[^\"\']*[\"\'][^>]*>\s*',
                 '',
